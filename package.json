@@ -1,0 +1,17 @@
+{
+  "name": "image-fallback-retry",
+  "version": "0.1.0",
+  "description": "Track image fallback attempts and retry delays.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
